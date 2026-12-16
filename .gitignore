@@ -1,0 +1,22 @@
+# Xcode user-specific (never commit)
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xccheckout*
+*.xcscmblueprint
+
+# Committed: CodeAutopsy.xcodeproj (hand-authored; verify/tune in Xcode).
+
+# Swift Package Manager
+.build/
+Packages/
+*.swiftpm
+package.xcworkspace/
+
+# macOS
+.DS_Store
+.Spotlight-V100
+Trashes/
+
+# Code Autopsy local state (never commit user data)
+Cards.json
