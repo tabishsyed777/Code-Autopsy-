@@ -39,3 +39,54 @@ Turn a solved bug into a light, funny, shareable "autopsy card" — a native mac
 7. Polish and final audit (icon, menu commands, VoiceOver, audit)
 
 Known limitations of redaction are listed in README.md under "Redaction limitations" once Phase 3 is complete.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Code-Autopsy-"]
+    root --> n0[".build/ (2842 files): Project file"]
+    root --> n1["Sources/ (19 files): Swift package source files"]
+    root --> n2["Tests/ (5 files): Swift package tests"]
+    root --> n3["CodeAutopsy.xcodeproj/ (3 files): Project file"]
+    root --> n4["CodeAutopsyApp/ (1 files): Project file"]
+    root --> n5["CodeAutopsy.entitlements: Project file"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Code-Autopsy-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 2877 |
+| **Primary Languages** | Swift (27) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.build/` | Directory | 2842 | Project directory |
+| `CodeAutopsy.xcodeproj/` | Directory | 3 | Project directory |
+| `CodeAutopsyApp/` | Directory | 1 | Project directory |
+| `Sources/` | Directory | 19 | Swift package source files |
+| `Tests/` | Directory | 5 | Swift package tests |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `CodeAutopsy.entitlements` | File | 1 | Project file |
+| `LICENSE` | File | 1 | License terms |
+| `Package.swift` | File | 1 | Project file |
+| `PROGRESS.md` | File | 1 | Documentation |
+| `README.md` | File | 1 | Project documentation |
+| `TESTING.md` | File | 1 | Documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Build Swift package** | `swift build` |
+| **Run Swift tests** | `swift test` |
